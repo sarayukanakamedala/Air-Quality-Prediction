@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Air Quality Prediction</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#74ebd5,#9face6);
+    text-align:center;
+    padding:30px;
+}
+
+.box{
+    background:white;
+    width:420px;
+    margin:auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+input{
+    width:90%;
+    padding:8px;
+    margin:6px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    margin-top:10px;
+    padding:10px 18px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>🌫 Air Quality Prediction System</h2>
+<p>Enter environmental values to check air quality</p>
+
+<form action="/predict" method="post">
+
+<input name="T" placeholder="Temperature (T)" required>
+<input name="TM" placeholder="Max Temperature (TM)" required>
+<input name="Tm" placeholder="Min Temperature (Tm)" required>
+<input name="SLP" placeholder="Sea Level Pressure (SLP)" required>
+<input name="H" placeholder="Humidity (H)" required>
+<input name="VV" placeholder="Visibility (VV)" required>
+<input name="V" placeholder="Wind Speed (V)" required>
+<input name="VM" placeholder="Max Wind Speed (VM)" required>
+
+<button type="submit">Predict AQI</button>
+
+</form>
+
+</div>
+
+<p style="margin-top:20px;color:#333;">
+AI-based Air Quality Monitoring System
+</p>
+
+</body>
+</html>

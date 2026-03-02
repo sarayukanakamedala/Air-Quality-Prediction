@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AQI Result</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#eef2f7;
+    text-align:center;
+    padding:40px;
+}
+
+.result{
+    background:white;
+    width:420px;
+    margin:auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+</style>
+</head>
+
+<body>
+
+<div class="result">
+
+<h1>🌍 Air Quality Report</h1>
+
+<h2>AQI Value: {{ prediction }}</h2>
+
+<h3 style="color:{{color}};">Status: {{ status }}</h3>
+
+<p>{{ message }}</p>
+
+<br>
+<a href="/">← Check Again</a>
+
+</div>
+
+</body>
+</html>
